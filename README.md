@@ -1,2 +1,2 @@
 # proyeccion-financiera-sql
-Proyección financiera con SQL crecimiento de ingresos y rentabilidad
+Proyección financiera y análisis de tendencia con SQL crecimiento de ingresos y rentabilidad
